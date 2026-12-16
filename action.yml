@@ -1,5 +1,5 @@
 name: "AgentAvow Trust Scan"
-description: "Scan an MCP/agent-tool repo via AgentAvow's free API; posts the trust grade as a PR comment, can fail the build."
+description: "Archived: use AgentAvow/AgentAvow/github-action."
 author: "AgentAvow"
 
 branding:
